@@ -3,7 +3,8 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-class P2_MinItemsExact
+// Cambio de Monedas (variante que s epued utilizar, solamente, una vez)
+class Program
 {
     static void Main()
     {
