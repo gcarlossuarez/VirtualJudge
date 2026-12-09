@@ -2,7 +2,7 @@
 		Metadata-&gt;&gt; '$.studentName' AS nombre2,
 		ActivityLogs.*
 FROM ActivityLogs
-WHERE Timestamp &gt;= '2026-12-05'
+WHERE Timestamp &gt;= '2026-12-08'
   -- 1. Elimina filas donde la columna sea NULL o esté vacía en SQL
   AND MetaData IS NOT NULL 
   AND TRIM(MetaData) != ''
